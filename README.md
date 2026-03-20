@@ -1,2 +1,3 @@
-# mini-devops-toolkit-bstz
-Automated issue comment bot repository
+# Mini Devops Toolkit Bstz
+
+Automated issue comment bot repository.
